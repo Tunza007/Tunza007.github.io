@@ -4,20 +4,33 @@ title: Accountability
 
 # Accountability
 
-## Definition (CISSP)
-- Accountability คือการผูกการกระทำทุกอย่างบนระบบเข้ากับตัวตนของผู้ที่ทำ ทำให้เอาผิดหรือให้ผู้นั้นรับผิดชอบได้
-- ต้องอาศัย **Identification, Authentication, Authorization** และ **Auditing (การบันทึก log)** ทำงานร่วมกัน
-- เป็นพื้นฐานของ **Non-repudiation** คือผู้กระทำปฏิเสธไม่ได้ว่าไม่ได้ทำ
+## Definition from CISSP
+- Accountability ensures that account management has assurance that only authorized users are accessing the system and using it properly.
 
-## Definition (NIST Glossary)
-- "The security goal that generates the requirement for actions of an entity to be traced uniquely to that entity." — NIST SP 800-12 Rev. 1
-- "The property of being able to trace activities on a system to individuals who may then be held responsible for their actions." — NISTIR 4734
-- แหล่งที่มา: [NIST Glossary – Accountability](https://csrc.nist.gov/glossary/term/accountability)
+## Alternate Definition
+- **NIST** (National Institute of Standards and Technology)
+- The security goal that generates the requirement for actions of an entity to be traced uniquely to that entity.
 
-## คำแปลภาษาไทย
-- **ความรับผิดชอบ / ภาระรับผิดชอบ (Accountability)** คือเป้าหมายด้านความมั่นคงปลอดภัยที่กำหนดให้การกระทำของแต่ละ entity ต้องสืบย้อนกลับไปหา entity นั้นได้อย่างเฉพาะเจาะจง
-- คือความสามารถในการติดตามกิจกรรมบนระบบย้อนกลับไปถึงตัวบุคคล เพื่อให้บุคคลนั้นรับผิดชอบต่อการกระทำของตนได้
+## การแปลความหมายด้วย GenAI
+แปลโดยใช้ Claude และ ChatGPT
 
-## ตัวอย่าง
-- **User account แยกรายบุคคล** — พนักงานทุกคนต้องมีบัญชีของตัวเอง ห้ามใช้บัญชีร่วมกัน (shared account) เพราะถ้าใช้ร่วมกันจะระบุไม่ได้ว่าใครเป็นคนทำ
-- **Audit log** — ระบบบันทึกว่าใคร (user ID) ทำอะไร เมื่อไร จากที่ไหน เช่น "user somchai ลบไฟล์ report.xlsx เวลา 14:05 จาก IP 10.0.0.12" ทำให้ตรวจสอบย้อนหลังได้เมื่อเกิดปัญหา
+### 1. Claude
+- **CISSP:** Accountability คือการทำให้ฝ่ายบริหารจัดการบัญชีผู้ใช้มั่นใจได้ว่า มีเฉพาะผู้ใช้ที่ได้รับอนุญาตเท่านั้นที่เข้าถึงระบบ และใช้งานระบบอย่างถูกต้อง
+- **NIST:** เป้าหมายด้านความมั่นคงปลอดภัยที่ทำให้เกิดข้อกำหนดว่า การกระทำของแต่ละ entity ต้องสามารถสืบย้อนกลับไปยัง entity นั้นได้อย่างเฉพาะเจาะจง
+
+### 2. ChatGPT
+- **CISSP:** (วางคำแปลจาก ChatGPT ตรงนี้)
+- **NIST:** (วางคำแปลจาก ChatGPT ตรงนี้)
+
+## ตัวอย่างในชีวิตจริง
+![Audit Log](01.jpg)
+
+- **Audit Log ในระบบองค์กร**
+  - ระบบบันทึกว่าใคร (User ID) ทำอะไร เมื่อไร จากเครื่องไหน เช่น "user somchai ลบไฟล์ report.xlsx เวลา 14:05 จาก IP 10.0.0.12" ทำให้ตรวจสอบย้อนหลังได้ว่าใครเป็นผู้กระทำ
+- **ห้ามใช้บัญชีร่วมกัน (No Shared Account)** — พนักงานทุกคนต้องมีบัญชีของตัวเอง เพราะถ้าหลายคนใช้บัญชีเดียวกันจะระบุไม่ได้ว่าใครเป็นคนทำ
+- **การโอนเงินผ่าน Mobile Banking**
+  - ทุกรายการต้องยืนยันตัวตนด้วย PIN หรือสแกนหน้า และธนาคารเก็บประวัติรายการไว้ ทำให้เจ้าของบัญชีปฏิเสธไม่ได้ว่าไม่ได้ทำรายการนั้น (Non-repudiation)
+
+## แหล่งอ้างอิง
+- [ISC2 CISSP Glossary – Student Guide](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
+- [NIST Glossary – Accountability](https://csrc.nist.gov/glossary/term/accountability)
