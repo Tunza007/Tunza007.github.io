@@ -4,10 +4,10 @@ title: Accountability
 
 # Accountability
 
-## Definition from CISSP
+## คำนิยามจาก CISSP
 - Accountability ensures that account management has assurance that only authorized users are accessing the system and using it properly.
 
-## Alternate Definition
+## คำนิยามจากแหล่งอื่น
 - **NIST** (National Institute of Standards and Technology)
 - The security goal that generates the requirement for actions of an entity to be traced uniquely to that entity.
 
