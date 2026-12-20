@@ -11,3 +11,9 @@
 *อธิบายคำศัพท์ที่เลือกจาก CompTIA 1 คำ*
 
 ลิงก์ส่งงาน: [Accountability](./Accountability)
+
+### 3. X’mas & NY Card (Steganography)
+
+_สร้างการ์ดอวยพรคริสต์มาสและปีใหม่ พร้อมซ่อนข้อความไว้ในรูปภาพด้วยเทคนิค Steganography แล้วนำขึ้นเว็บไซต์ด้วย GitHub Pages_
+
+ลิงก์ส่งงาน: [X’mas & NY Card](https://tunza007.github.io/Steg)
