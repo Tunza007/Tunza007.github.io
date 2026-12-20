@@ -17,3 +17,9 @@
 _สร้างการ์ดอวยพรคริสต์มาสและปีใหม่ พร้อมซ่อนข้อความไว้ในรูปภาพด้วยเทคนิค Steganography แล้วนำขึ้นเว็บไซต์ด้วย GitHub Pages_
 
 ลิงก์ส่งงาน: [X’mas & NY Card](https://tunza007.github.io/Steg)
+
+### 4. Integrity Checking
+
+_ตรวจสอบความถูกต้องของข้อมูลด้วยค่าแฮช SHA-256 โดยสร้างไฟล์ แก้ไขเนื้อหา แล้วเปรียบเทียบค่าแฮชที่เปลี่ยนไป_
+
+ลิงก์ส่งงาน: [Integrity Checking](https://tunza007.github.io/Integrity-Checking)
