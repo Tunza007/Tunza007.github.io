@@ -49,3 +49,41 @@
    whoami
    who
    ```
+
+   ## รูปผลการทดลอง
+
+### การสร้าง User บนเครื่อง Server
+
+![การสร้าง user](img/ssh-collab-useradd.png)
+
+### เช็ก IP เครื่องและรัน `who` บน Server
+
+![ผลคำสั่ง who บน Server](img/ssh-collab-who.png)
+
+### หน้าจอฝั่งผู้ใช้งานแต่ละคน
+
+**1. waranya - PuTTY (macOS)**
+
+![waranya](img/ssh-collab-waranya.png)
+
+**2. thanakrit - Termius (Windows)**
+
+![thanakrit](img/ssh-collab-thanakrit.png)
+
+**3. phoodis - Git Bash (Windows)**
+
+![phoodis](img/ssh-collab-phoodis.png)
+
+**4. phanuphog - PowerShell (Windows)**
+
+![phanuphog](img/ssh-collab-phanuphog.png)
+
+
+## สมาชิกกลุ่ม Business
+
+## Let's Collab
+
+- Waranya Panphadung 6630250427 (`waranya`)
+- [Thanakrit Sirisrisakdet 6630250141 (`thanakrit`)](https://tunza007.github.io/Lets-collab)
+- Phoodis Phokhamart 6630250371 (`phoodis`)
+- Phanuphong Srisuyong 6630250362 (`phanuphog`)
