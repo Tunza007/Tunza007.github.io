@@ -41,4 +41,4 @@ title: Security Controls in Daily Life
 | 1  | Waranya Panphadung       | 6630250427 | [Smoke_Detectors](https://waranya-pan.github.io/Smoke_Detectors), [Encryption](https://waranya-pan.github.io/Encryption) |
 | 2  | Thanakrit Sirisrisakdet  | 6630250141 | [Smoke Detectors](https://tunza007.github.io/Smoke_Detectors), [Encryption](https://tunza007.github.io/Encryption) |
 | 3  | Phoodis Phokhamart       | 6630250371 | [Smoke Detectors](https://phoodis.github.io/Smoke_Detectors), [Encryption](https://phoodis.github.io/Encryption) |
-| 4  | Phanuphong Srisuyong     | 6630250362 | - |
+| 4  | Phanuphong Srisuyong     | 6630250362 | [Smoke_Detectors](https://oreopn.github.io/Smoke_Detectors), [Encryption](https://oreopn.github.io/Encryption) |
