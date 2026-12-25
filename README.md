@@ -28,3 +28,9 @@ _ตรวจสอบความถูกต้องของข้อมู�
 *สร้าง user บน Linux Server แล้ว SSH เข้าใช้งานพร้อมกัน*
 
 - ลิงก์ส่งงาน: [Let's Collab](https://Tunza007.github.io/Lets-collab)
+
+## งานอื่น ๆ ใน Class เรียน
+
+### ชื่อกลุ่ม Business
+### Security Controls in Daily Life
+- ลิงก์: [Encryption](https://tunza007.github.io/Encryption) & [Smoker_Detectors](https://tunza007.github.io/Decryption)
