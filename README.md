@@ -33,4 +33,4 @@ _ตรวจสอบความถูกต้องของข้อมู�
 
 ### ชื่อกลุ่ม Business
 ### Security Controls in Daily Life
-- ลิงก์: [Encryption](https://tunza007.github.io/Encryption) & [Smoker_Detectors](https://tunza007.github.io/Decryption)
+- ลิงก์: [Smoker_Detectors](https://tunza007.github.io/Decryption) & [Encryption](https://tunza007.github.io/Encryption)
