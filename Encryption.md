@@ -30,3 +30,15 @@ title: Security Controls in Daily Life
 **Preventive (Preventative)**
 
 เหตุผล: ช่วย **ป้องกัน (Prevent)** ไม่ให้ผู้ไม่มีสิทธิ์อ่านข้อมูลได้ตั้งแต่แรก แม้จะดักจับข้อมูลระหว่างทางหรือขโมยอุปกรณ์ไป ก็อ่านเนื้อหาไม่ได้หากไม่มีกุญแจ ทั้งนี้ Encryption ไม่ได้ป้องกันการขโมยหรือลบข้อมูล แต่ป้องกันการเปิดเผยข้อมูล (Confidentiality)
+## รูปภาพสมาชิกในกลุ่ม
+
+![Group](img/group.jpg)
+
+## รายชื่อสมาชิกในกลุ่ม Business
+
+| No | Fullname                 | Student ID | Github Page |
+| -- | ------------------------ | ---------- | ----------- |
+| 1  | Waranya Panphadung       | 6630250427 | - |
+| 2  | Thanakrit Sirisrisakdet  | 6630250141 | [Smoke Detectors](https://tunza007.github.io/Smoke_Detectors), [Encryption](https://tunza007.github.io/Encryption) |
+| 3  | Phoodis Phokhamart       | 6630250371 | - |
+| 4  | Phanuphong Srisuyong     | 6630250362 | - |
