@@ -34,7 +34,7 @@ title: Security Controls in Daily Life
 
 ![Group](img/Group.jpg)
 
-## รายชื่อสมาชิกในกลุ่ม Business
+## รายชื่อสมาชิกในกลุ่ม Business 
 
 | No | Fullname                 | Student ID | Github Page |
 | -- | ------------------------ | ---------- | ----------- |
